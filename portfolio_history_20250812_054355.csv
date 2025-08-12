@@ -1,0 +1,12 @@
+Date,Ticker,Transaction Type,Shares,Price,Total Shares,Transaction Value
+2025-07-14,AAPL,Initial,10
+2025-07-14,MSFT,Initial,15
+2025-07-14,AMZN,Initial,10,
+2025-07-16,MSFT,Sell,5
+2025-07-17,AAPL,Sell,5
+2025-07-19,MSFT,Sell,3
+2025-07-24,MSFT,Sell,4
+2025-07-28,MSFT,Buy,4
+2025-07-31,MSFT,Buy,5
+2025-08-09,MSFT,Buy,3
+2025-08-12,MSFT,Buy,3
